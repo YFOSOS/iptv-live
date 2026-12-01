@@ -1,20 +1,20 @@
 #EXTM3U
 # 高清版 2026-11-30 23:10 青灰重制v2 · 80台全活 · 唯缺青海
 # 补换8台(逐条ffmpeg抽帧验台标+实测速度): CCTV-3/深圳/广西/西藏/海南→221.7服务器, 湖北→27.129/39, 东南→福建广电zohi(该源部分时段垫片), 安徽提速171→905KB/s
-# 青海卫视: 公共源十余候选全灭, 暂缺; 其余80台原URL全数保留
+# 央视速度压线(三轮单线测速中位数<1000KB/s): CCTV-3/4/6/10/11→118.193服务器; 其余央视源均1.0-2.5MB/s过线, 暂无更低压档; CCTV-1在118.193#0001中位916但偶发1438, 待观察暂不动
 
 央视,#genre#
 CCTV-1 综合,http://27.129.145.110:4433/hls/1/index.m3u8
 CCTV-2 财经,http://27.129.145.110:4433/hls/2/index.m3u8
-CCTV-3 综艺,http://221.7.175.154:8445/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-4 中文国际,http://27.129.145.110:4433/hls/4/index.m3u8
+CCTV-3 综艺,http://118.193.115.2:9901/tsfile/live/0003_1.m3u8?key=txiptv
+CCTV-4 中文国际,http://118.193.115.2:9901/tsfile/live/0004_1.m3u8?key=txiptv
 CCTV-5 体育,http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
-CCTV-6 电影,http://27.129.145.110:4433/hls/6/index.m3u8
+CCTV-6 电影,http://118.193.115.2:9901/tsfile/live/0006_1.m3u8?key=txiptv
 CCTV-7 国防军事,http://27.129.145.110:4433/hls/7/index.m3u8
 CCTV-8 电视剧,http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-9 纪录,http://27.129.145.110:4433/hls/9/index.m3u8
-CCTV-10 科教,http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV-11 戏曲,http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-10 科教,http://118.193.115.2:9901/tsfile/live/0010_1.m3u8?key=txiptv
+CCTV-11 戏曲,http://118.193.115.2:9901/tsfile/live/0011_1.m3u8?key=txiptv
 CCTV-12 社会与法,http://27.129.145.110:4433/hls/12/index.m3u8
 CCTV-13 新闻,http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-14 少儿,http://118.193.115.2:9901/tsfile/live/0014_1.m3u8?key=txiptv
