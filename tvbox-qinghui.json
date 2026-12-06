@@ -1,0 +1,35 @@
+{
+ "spider": "",
+ "sites": [],
+ "lives": [
+  {
+   "name": "青灰·全卷m3u",
+   "type": 0,
+   "url": "https://fastly.jsdelivr.net/gh/YFOSOS/iptv-live@main/live.m3u",
+   "playerType": 1,
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
+  },
+  {
+   "name": "青灰·全卷txt",
+   "type": 0,
+   "url": "https://fastly.jsdelivr.net/gh/YFOSOS/iptv-live@main/live-v2.txt",
+   "playerType": 1,
+   "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
+  }
+ ],
+ "flags": [
+  "youku",
+  "qq",
+  "iqiyi",
+  "qiyi",
+  "letv",
+  "sohu",
+  "tudou",
+  "pptv",
+  "mgtv",
+  "wasu",
+  "bilibili"
+ ],
+ "wallpaper": "",
+ "logo": ""
+}
